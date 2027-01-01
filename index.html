@@ -111,37 +111,49 @@ footer{text-align:center;padding:35px 0 48px;font:10px 'DM Mono';opacity:.7;line
 </div><div class="toast" id="toast">the cat council has been informed 🐈‍⬛</div>
 <script>
 function unlock(){document.getElementById('secret').classList.add('show');let b=document.getElementById('unlock');b.textContent='UNLOCKED 💗';b.disabled=true;toast('bonus affection successfully delivered 💌');for(let i=0;i<28;i++){let s=document.createElement('span');s.className='confetti';s.textContent=['💗','✨','🎀','♡','🌸'][Math.floor(Math.random()*5)];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.7+'s';s.style.fontSize=(15+Math.random()*18)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),3400)}}
-// Scroll-triggered audio. A first tap anywhere unlocks playback on mobile browsers.
+// Audio system: scroll entrances + random sound on page open and every tap.
 let audioUnlocked=false;
 let activeScrollAudio=null;
 const scrollAudioCards=[...document.querySelectorAll('[data-scroll-audio]')];
-const scrollAudioElements=scrollAudioCards.map(card=>card.querySelector('audio'));
+const scrollAudioElements=scrollAudioCards.map(card=>card.querySelector('audio')).filter(Boolean);
+let lastRandomAudio=null;
 
-function unlockScrollAudio(){
-  if(audioUnlocked) return;
-  audioUnlocked=true;
-  // A muted play/pause inside the user's gesture prepares media playback on mobile Safari.
-  scrollAudioElements.forEach(async audio=>{
-    try{
-      audio.muted=true;
-      await audio.play();
+function stopOtherAudios(keep=null){
+  scrollAudioElements.forEach(audio=>{
+    if(audio!==keep){
       audio.pause();
       audio.currentTime=0;
-      audio.muted=false;
-    }catch(error){
-      audio.muted=false;
     }
   });
 }
-document.addEventListener('pointerdown',unlockScrollAudio,{once:true,passive:true});
-document.addEventListener('touchstart',unlockScrollAudio,{once:true,passive:true});
-document.addEventListener('keydown',unlockScrollAudio,{once:true});
+function playOneRandomAudio(){
+  if(!scrollAudioElements.length) return;
+  let choices=scrollAudioElements.filter(audio=>audio!==lastRandomAudio);
+  if(!choices.length) choices=scrollAudioElements;
+  const audio=choices[Math.floor(Math.random()*choices.length)];
+  lastRandomAudio=audio;
+  stopOtherAudios(audio);
+  activeScrollAudio=audio;
+  audio.currentTime=0;
+  audio.play().catch(()=>{});
+}
+function unlockAndPlayFromTap(){
+  audioUnlocked=true;
+  playOneRandomAudio();
+}
+
+// Try one random sound immediately when the page opens.
+// Browsers may block this until the visitor interacts with the page.
+playOneRandomAudio();
+
+// Every tap/click anywhere starts one random sound. pointerdown covers touch and mouse.
+document.addEventListener('pointerdown',unlockAndPlayFromTap,{passive:true});
+document.addEventListener('keydown',unlockAndPlayFromTap);
 
 scrollAudioElements.forEach(audio=>{
   audio.addEventListener('play',()=>{
-    scrollAudioElements.forEach(other=>{
-      if(other!==audio){other.pause();other.currentTime=0;}
-    });
+    stopOtherAudios(audio);
+    activeScrollAudio=audio;
   });
 });
 

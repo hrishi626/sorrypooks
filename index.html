@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffe0ec">
+<title>sorry pooks ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@500;600;700;800;900&family=Patrick+Hand&display=swap');
+:root{--pink:#ffe0ec;--pink2:#ffb8d1;--hot:#ff4d91;--ink:#382537;--cream:#fffaf5;--lilac:#e9ddff;--yellow:#fff0ad;--mint:#d9f5e3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pink);color:var(--ink);font-family:Nunito,system-ui,sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer} .wrap{width:min(880px,91%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;font:10px 'DM Mono';letter-spacing:.08em;text-transform:uppercase}
+.tag{border:1.5px solid var(--ink);border-radius:30px;padding:7px 10px;background:#fff8}
+.hero{min-height:80vh;display:grid;place-items:center;text-align:center;position:relative;padding:35px 0 55px}
+.card{background:var(--cream);border:2px solid var(--ink);border-radius:27px;padding:clamp(24px,6vw,52px);width:100%;box-shadow:7px 7px 0 var(--ink);transform:rotate(-.7deg)}
+.stamp{display:inline-block;background:var(--yellow);border:1.5px solid var(--ink);padding:7px 11px;transform:rotate(3deg);font:10px 'DM Mono';margin-bottom:18px}
+.eyebrow{font:10px 'DM Mono';letter-spacing:.13em;text-transform:uppercase;opacity:.7}
+h1{font-size:clamp(58px,13vw,110px);line-height:.83;letter-spacing:-.09em;color:var(--hot);text-shadow:3px 3px 0 var(--ink);margin:17px 0;font-weight:900}
+.hero p{max-width:480px;margin:18px auto;line-height:1.6;font-size:17px}
+.btn{background:var(--hot);color:#fff;border:2px solid var(--ink);border-radius:13px;padding:12px 17px;font-weight:900;box-shadow:4px 4px 0 var(--ink);transition:.15s}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.float{position:absolute;font-size:clamp(25px,6vw,45px);animation:bob 3s ease-in-out infinite;pointer-events:none}.f1{top:12%;left:1%}.f2{top:18%;right:1%;animation-delay:.7s}.f3{bottom:9%;left:6%;animation-delay:1.2s}.f4{bottom:8%;right:5%;animation-delay:1.7s}
+@keyframes bob{50%{transform:translateY(-12px) rotate(10deg)}}
+section{padding:48px 0}.head{text-align:center;margin-bottom:22px}.head h2{font-size:clamp(29px,7vw,45px);letter-spacing:-.06em;margin:7px 0}
+.paper{background:var(--cream);border:2px solid var(--ink);border-radius:21px;padding:clamp(21px,5vw,38px);box-shadow:5px 5px 0 var(--ink)}
+.letter{font-size:16px;line-height:1.8}.letter p{margin:0 0 13px}.hand{font:25px 'Patrick Hand';color:var(--hot)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.tile{border:2px solid var(--ink);border-radius:17px;padding:17px;background:var(--cream);box-shadow:4px 4px 0 var(--ink);transform:rotate(var(--rot,0deg))}
+.tile:nth-child(2){background:var(--lilac)}.tile:nth-child(3){background:var(--yellow)}.tile:nth-child(4){background:var(--mint)}
+.bigemoji{font-size:39px}.tile h3{margin:7px 0 4px;font-size:16px}.tile p{font-size:13px;line-height:1.5;margin:0}
+.memes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.meme{background:white;border:2px solid var(--ink);border-radius:15px;overflow:hidden;box-shadow:4px 4px 0 var(--ink);text-align:center}
+.meme .pic{padding:19px 5px;font-size:clamp(42px,9vw,66px);background:var(--lilac)}
+.meme:nth-child(2) .pic{background:var(--yellow)}.meme:nth-child(3) .pic{background:var(--mint)}.meme:nth-child(4) .pic{background:#ffd2d2}
+.meme b{display:block;padding:11px 9px 3px;font-size:13px}.meme small{display:block;padding:0 8px 13px;font:9px 'DM Mono';opacity:.65}
+.audio-card{background:var(--cream);border:2px solid var(--ink);border-radius:18px;padding:17px;box-shadow:4px 4px 0 var(--ink);margin:12px 0}
+.audio-title{display:flex;align-items:center;gap:10px;font-weight:900}.audio-title span{font-size:26px}
+audio{width:100%;margin-top:12px;height:38px}
+.audio-note{font:10px 'DM Mono';opacity:.65;line-height:1.5;margin-top:8px}
+.secret{background:var(--yellow);border:2px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);padding:26px 18px;text-align:center}
+.secret-msg{display:none;font-size:clamp(19px,4vw,27px);font-weight:900;line-height:1.4;max-width:550px;margin:20px auto 0}.secret-msg.show{display:block;animation:pop .4s ease}
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+.verdict{background:var(--ink);color:white;border-radius:22px;padding:24px;text-align:center}.verdict .cat{font-size:58px}.verdict h3{margin:6px;font-size:25px}.verdict p{color:#ffe0ec;line-height:1.6;font-size:14px}
+footer{text-align:center;padding:35px 0 48px;font:10px 'DM Mono';opacity:.7;line-height:1.8}
+.toast{position:fixed;bottom:15px;left:50%;transform:translate(-50%,130px);background:var(--ink);color:white;padding:11px 15px;border-radius:30px;font-size:12px;z-index:10;transition:.3s;white-space:nowrap}.toast.show{transform:translate(-50%,0)}
+.confetti{position:fixed;top:-20px;z-index:20;pointer-events:none;animation:fall 2.7s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(650deg);opacity:0}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.tile{transform:none}.hero{min-height:74vh}.float{opacity:.7}.topbar{font-size:9px}.letter{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span>✿ the extremely unserious apology dept.</span><span class="tag">case: pooks ♡</span></nav>
+<header class="hero">
+<span class="float f1">🎀</span><span class="float f2">💗</span><span class="float f3">🧸</span><span class="float f4">✨</span>
+<div class="card">
+<div class="stamp">BREAKING NEWS • SILLY BOY UNDER INVESTIGATION</div>
+<div class="eyebrow">a tiny website made for one specific Pooks</div>
+<h1>SORRY<br>POOKS.</h1>
+<p>Welcome to my very serious, highly professional, totally-not-made-in-a-panic apology headquarters.</p>
+<button class="btn" onclick="document.getElementById('real').scrollIntoView({behavior:'smooth'})">ENTER THE CHAOS ↓</button>
+<p class="eyebrow" style="margin-top:17px">warning: contains affection, clownery + a suspicious amount of HTML</p>
+</div></header>
+
+<section id="real"><div class="head"><div class="eyebrow">01 / before the tomfoolery</div><h2>One real thing first. 💗</h2></div>
+<div class="paper letter">
+<div class="hand">Hey Pooks,</div>
+<p>I know you said it's fine and that we'll talk later, and I don't want to make you feel like you have to reply before you're ready. I just wanted to say this properly.</p>
+<p>I know you were making the effort to come all the way from Matunga to surprise me. That was genuinely so thoughtful, and I'm really sorry the plan fell through. I had already made plans, I wasn't feeling well, and my dad didn't let me go out — but I know that doesn't make the disappointment disappear.</p>
+<p>I really did want to see you. I appreciate that you planned it, and I hope you don't think I took that effort for granted. I'm sorry today didn't go how you wanted it to.</p>
+<p>And I remember you saying you didn't want us to start the new year with a fight. I don't either. I care about you, and I hope this makes you smile a little whenever you feel like opening it.</p>
+<p><b>No pressure to reply right now. Just wanted you to know I'm sorry, and that I appreciate you, Pooks. ❤️</b></p>
+<div class="hand">— Hrishi (currently being patched to version 2.0)</div>
+</div></section>
+
+<section><div class="head"><div class="eyebrow">02 / official incident report</div><h2>TODAY'S PLOT HAD NO BUSINESS BEING THIS COMPLICATED.</h2></div>
+<div class="grid">
+<div class="tile" style="--rot:-1deg"><div class="bigemoji">🤒</div><h3>THE SINUS CINEMATIC UNIVERSE</h3><p>Head: buffering. Sinuses: doing side quests. Brain: unavailable due to maintenance.</p></div>
+<div class="tile" style="--rot:1deg"><div class="bigemoji">🎁</div><h3>ANAYA'S SURPRISE ARC</h3><p>A surprise from Matunga?? Effort detected. Wholesomeness levels: illegal. My response: absolute NPC behaviour.</p></div>
+<div class="tile" style="--rot:1deg"><div class="bigemoji">🗓️</div><h3>THE PLANS ALREADY EXISTED</h3><p>My calendar was booked. My brain was not. The writers are being fired.</p></div>
+<div class="tile" style="--rot:-1deg"><div class="bigemoji">🚧</div><h3>THE DAD PERMISSION BOSS FIGHT</h3><p>Final boss appeared. I lost the dialogue option. HRISHI.exe has been sent to the repair shop.</p></div>
+</div></section>
+
+<section><div class="head"><div class="eyebrow">03 / scientifically questionable memes</div><h2>ME WHEN THE ONE JOB WAS TO BE AVAILABLE:</h2></div>
+<div class="memes">
+<div class="meme"><div class="pic">🧍‍♂️🧠</div><b>Brain has filed for permanent leave.</b><small>Windows 98 startup sound playing in my last two brain cells.</small></div>
+<div class="meme"><div class="pic">🐈‍⬛⚖️</div><b>The council of cats is NOT amused.</b><small>bro has been sentenced to do better.</small></div>
+<div class="meme"><div class="pic">📉🤡</div><b>My planning skills 📉📉📉</b><small>stonks have never been this un-stonked.</small></div>
+<div class="meme"><div class="pic">🫡💐</div><b>Pooks: 10/10 surprise. Me: 404 availability not found.</b><small>the duality of a man who needs a software update.</small></div>
+<div class="meme"><div class="pic">🦧💻</div><b>Me coding an apology website on my phone.</b><small>the IT department is literally one guy.</small></div>
+<div class="meme"><div class="pic">🥺👉👈</div><b>Submitting apology v1.0. Please ignore previous bugs.</b><small>patch notes: improved communication, reduced clown activity.</small></div>
+</div></section>
+
+<section><div class="head"><div class="eyebrow">04 / sound effects department</div><h2>THE AUDIO JUMPSCARE ZONE 🔊</h2><p class="eyebrow">six tiny sound effects, zero voice notes, maximum nonsense</p><p style="font-size:13px;line-height:1.5;max-width:500px;margin:12px auto">Want the sound effects to trigger as you scroll? Tap the button once. Then each sound gets its dramatic entrance when its card appears. Your phone/browser may still block automatic sound, because apparently it hates fun.</p><button class="btn" id="soundToggle" onclick="enableScrollSounds()">🔊 ENABLE SCROLL CHAOS</button><p class="audio-note" id="soundStatus" aria-live="polite">Sound is off until Pooks gives the chaos department permission.</p></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>💥</span> 001 — VINE BOOM MOMENT</div><audio controls preload="none" src="audio/vine-boom.mp3"></audio><div class="audio-note">Upload as audio/vine-boom.mp3 · dramatic reveal / terrible decisions</div></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>🪟</span> 002 — WINDOWS ERROR</div><audio controls preload="none" src="audio/windows-error.mp3"></audio><div class="audio-note">Upload as audio/windows-error.mp3 · HRISHI.exe has stopped working</div></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>🗿</span> 003 — BRUH SOUND</div><audio controls preload="none" src="audio/bruh.mp3"></audio><div class="audio-note">Upload as audio/bruh.mp3 · no further explanation needed</div></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>🪈</span> 004 — GOOFY CARTOON BOING</div><audio controls preload="none" src="audio/boing.mp3"></audio><div class="audio-note">Upload as audio/boing.mp3 · for every clown moment</div></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>📺</span> 005 — RECORD SCRATCH</div><audio controls preload="none" src="audio/record-scratch.mp3"></audio><div class="audio-note">Upload as audio/record-scratch.mp3 · plot twist detected</div></div>
+<div class="audio-card" data-scroll-audio><div class="audio-title"><span>🐸</span> 006 — SILLY GOOFY LAUGH</div><audio controls preload="none" src="audio/goofy-laugh.mp3"></audio><div class="audio-note">Upload as audio/goofy-laugh.mp3 · certified nonsense soundtrack</div></div>
+<div class="audio-note" style="text-align:center;margin-top:15px">Sound department policy: one sound at a time. We are chaotic, not a construction site. ♡</div>
+</section>
+
+<section><div class="head"><div class="eyebrow">04.5 / technical post-mortem</div><h2>THE APOLOGY PATCH NOTES 🧑‍💻</h2></div><div class="paper"><p><b>Version 1.0.1 — Pooks Edition</b></p><p>🐛 Fixed: acting like a calendar notification is a personality.</p><p>🛠️ Improved: appreciation for surprise missions from Matunga.</p><p>🚫 Removed: the “maybe the universe will sort it out” planning strategy.</p><p>💗 Added: a reminder that your effort matters, even when plans don't work out.</p><p><b>Known issue:</b> Developer is still a certified silly goose. Further updates pending.</p></div></section>
+
+<section><div class="head"><div class="eyebrow">05 / court is now in session</div><h2>THE PEOPLE vs. HRISHI</h2></div>
+<div class="verdict"><div class="cat">🐱‍⚖️</div><div class="eyebrow">supreme court of tiny cats</div><h3>VERDICT: DO BETTER, BRO.</h3><p><b>Additional judicial observation:</b> Pooks is not responsible for fixing the developer's clownery.</p><p><b>Charge:</b> An unfortunate day involving poor timing and a cancelled surprise.</p><p><b>Sentence:</b> Be more thoughtful, communicate better, and appreciate Anaya's effort properly.</p><p><b>Appeal:</b> Denied. The cat has spoken.</p></div></section>
+
+<section><div class="head"><div class="eyebrow">06 / secret bonus level</div><h2>one last tiny thing...</h2></div>
+<div class="secret"><div style="font-size:48px">🎀</div><p style="font-weight:900;font-size:18px">POOKS HAS UNLOCKED A SECRET MESSAGE.</p><button class="btn" id="unlock" onclick="unlock()">UNLOCK IT 🔓</button>
+<div class="secret-msg" id="secret">I hope your day gets a little better. You deserve lovely surprises too — especially the ones that actually happen. Thank you for thinking of me. I'm sorry this one didn't work out. Sending you the biggest virtual bouquet of flowers and one (1) reformed clown, Pooks. 💐🤡💗</div></div></section>
+<footer>made on a phone, with love, panic, and 47 open browser tabs in spirit<br>THE POOKS APOLOGY DEPARTMENT © 2027 ♡</footer>
+</div><div class="toast" id="toast">the cat council has been informed 🐈‍⬛</div>
+<script>
+function unlock(){document.getElementById('secret').classList.add('show');let b=document.getElementById('unlock');b.textContent='UNLOCKED 💗';b.disabled=true;toast('bonus affection successfully delivered 💌');for(let i=0;i<28;i++){let s=document.createElement('span');s.className='confetti';s.textContent=['💗','✨','🎀','♡','🌸'][Math.floor(Math.random()*5)];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.7+'s';s.style.fontSize=(15+Math.random()*18)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),3400)}}
+let scrollSoundsEnabled=false;
+let soundObserver=null;
+function enableScrollSounds(){
+  const audios=[...document.querySelectorAll('[data-scroll-audio] audio')];
+  const button=document.getElementById('soundToggle');
+  const status=document.getElementById('soundStatus');
+  if(scrollSoundsEnabled){
+    scrollSoundsEnabled=false;
+    if(soundObserver) soundObserver.disconnect();
+    audios.forEach(a=>{a.pause();a.currentTime=0});
+    button.textContent='🔊 ENABLE SCROLL CHAOS';
+    status.textContent='Scroll sounds switched off. Peace has returned.';
+    return;
+  }
+  // A user tap is required by mobile browsers before sound can play.
+  // Briefly start each file muted to request playback permission, then stop it.
+  Promise.all(audios.map(async a=>{
+    try{a.muted=true; await a.play(); a.pause(); a.currentTime=0; a.muted=false; return true;}
+    catch(e){a.muted=false; return false;}
+  })).then(results=>{
+    scrollSoundsEnabled=true;
+    button.textContent='🔇 TURN OFF SCROLL CHAOS';
+    status.textContent='Scroll chaos enabled. Each sound will play as its card enters view (if your browser allows it).';
+    if(soundObserver) soundObserver.disconnect();
+    soundObserver=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(!entry.isIntersecting || !scrollSoundsEnabled) return;
+        const current=entry.target.querySelector('audio');
+        if(!current || current.dataset.autoPlayed==='yes') return;
+        audios.forEach(a=>{if(a!==current){a.pause();a.currentTime=0}});
+        current.dataset.autoPlayed='yes';
+        current.currentTime=0;
+        current.play().catch(()=>{status.textContent='Your browser blocked scroll audio. Tap the play button on a sound card instead.'});
+      });
+    },{threshold:0.55});
+    document.querySelectorAll('[data-scroll-audio]').forEach(card=>soundObserver.observe(card));
+  });
+}
+document.querySelectorAll('[data-scroll-audio] audio').forEach(a=>a.addEventListener('play',()=>{
+  document.querySelectorAll('[data-scroll-audio] audio').forEach(other=>{if(other!==a)other.pause()});
+}));
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2300)}
+</script>
+</body></html>
